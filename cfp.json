@@ -3175,6 +3175,27 @@
                 "notification": "2027-05-06",
                 "is_verified": true
             }
+        },
+        "2028": {
+            "date": "August 16-18, 2028",
+            "start_date": "2028-08-16",
+            "finish_date": "2028-08-18",
+            "url": "https://www.usenix.org/conference/usenixsecurity28",
+            "location": "Seattle, WA, USA",
+            "Estimated (Cycle 1)": {
+                "abstract_deadline": "2027-08-18",
+                "deadline": "2027-08-25",
+                "early_notification": "2027-10-06",
+                "notification": "2027-12-03",
+                "is_verified": false
+            },
+            "Estimated (Cycle 2)": {
+                "abstract_deadline": "2028-01-19",
+                "deadline": "2028-01-26",
+                "early_notification": "2028-03-09",
+                "notification": "2028-05-05",
+                "is_verified": false
+            }
         }
     },
     "ASPLOS": {
@@ -3650,15 +3671,15 @@
             "finish_date": "2028-03-01",
             "url": "https://www.usenix.org/conference/fast28",
             "location": "Seattle, WA, USA",
-            "Estimated (Spring)": {
-                "deadline": "2027-03-17",
-                "notification": "2027-06-04",
-                "is_verified": false
+            "Spring": {
+                "deadline": "2027-03-16",
+                "notification": "2027-06-03",
+                "is_verified": true
             },
-            "Estimated (Fall)": {
-                "deadline": "2027-09-15",
-                "notification": "2027-12-08",
-                "is_verified": false
+            "Fall": {
+                "deadline": "2027-09-07",
+                "notification": "2027-12-07",
+                "is_verified": true
             }
         }
     },
@@ -5207,6 +5228,19 @@
                 "notification": "2027-03-16",
                 "is_verified": true
             }
+        },
+        "2028": {
+            "date": "July 10-12, 2028",
+            "start_date": "2028-07-10",
+            "finish_date": "2028-07-12",
+            "url": "https://www.usenix.org/conference/osdi28",
+            "location": "Seattle, WA, USA",
+            "Estimated": {
+                "abstract_deadline": "2027-12-01",
+                "deadline": "2027-12-08",
+                "notification": "2028-03-16",
+                "is_verified": false
+            }
         }
     },
     "ECCV": {
@@ -6033,11 +6067,11 @@
             }
         },
         "2027": {
-            "date": "December 9-11, 2027",
-            "start_date": "2027-12-09",
-            "finish_date": "2027-12-11",
-            "url": "https://2026.rtss.org/",
-            "location": "",
+            "date": "November 30 - December 3, 2027",
+            "start_date": "2027-11-30",
+            "finish_date": "2027-12-03",
+            "url": "https://2027.rtss.org/",
+            "location": "Naples, Italy",
             "Estimated": {
                 "deadline": "2027-05-21",
                 "notification": "2027-07-01",
@@ -6327,6 +6361,37 @@
                 "notification": "2027-01-19",
                 "is_verified": true
             }
+        },
+        "2028": {
+            "date": "June 17-23, 2028",
+            "start_date": "2028-06-17",
+            "finish_date": "2028-06-23",
+            "url": "https://2028.sigmod.org/",
+            "location": "Seoul, South Korea",
+            "Cycle-1": {
+                "abstract_deadline": "2027-01-10",
+                "deadline": "2027-01-17",
+                "notification": "2027-04-25",
+                "is_verified": true
+            },
+            "Cycle-2": {
+                "abstract_deadline": "2027-04-10",
+                "deadline": "2027-04-17",
+                "notification": "2027-07-28",
+                "is_verified": true
+            },
+            "Cycle-3": {
+                "abstract_deadline": "2027-07-10",
+                "deadline": "2027-07-17",
+                "notification": "2027-10-23",
+                "is_verified": true
+            },
+            "Cycle-4": {
+                "abstract_deadline": "2027-10-10",
+                "deadline": "2027-10-17",
+                "notification": "2028-01-23",
+                "is_verified": true
+            }
         }
     },
     "WWW": {
@@ -6424,6 +6489,7 @@
             "location": "Amsterdam, The Netherlands",
             "none": {
                 "deadline": "2027-01-20",
+                "early_notification": "2027-03-04",
                 "notification": "2027-04-23",
                 "is_verified": true
             }
