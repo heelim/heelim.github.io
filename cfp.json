@@ -3352,12 +3352,7 @@
             "finish_date": "2028-04-15",
             "url": "https://www.asplos-conference.org/",
             "location": "",
-            "Estimated (Spring)": {
-                "deadline": "2027-04-15",
-                "notification": "2027-07-27",
-                "is_verified": false
-            },
-            "Estimated (Summer)": {
+            "Estimated": {
                 "deadline": "2027-09-09",
                 "notification": "2027-12-21",
                 "is_verified": false
