@@ -280,19 +280,17 @@
             "finish_date": "2027-10-15",
             "url": "https://www.sigsac.org/ccs/CCS2027/",
             "location": "Atlanta, GA, USA",
-            "Estimated (Cycle-1)": {
-                "abstract_deadline": "2027-01-07",
-                "deadline": "2027-01-14",
-                "early_notification": "2027-02-20",
-                "notification": "2027-04-09",
-                "is_verified": false
+            "Cycle-1": {
+                "abstract_deadline": "2027-01-11",
+                "deadline": "2027-01-15",
+                "notification": "2027-04-14",
+                "is_verified": true
             },
-            "Estimated (Cycle-2)": {
-                "abstract_deadline": "2027-04-22",
-                "deadline": "2027-04-29",
-                "early_notification": "2027-06-03",
-                "notification": "2027-07-17",
-                "is_verified": false
+            "Cycle-2": {
+                "abstract_deadline": "2027-04-12",
+                "deadline": "2027-04-19",
+                "notification": "2027-07-14",
+                "is_verified": true
             }
         }
     },
