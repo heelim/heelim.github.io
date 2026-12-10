@@ -284,13 +284,13 @@
                 "abstract_deadline": "2027-01-11",
                 "deadline": "2027-01-15",
                 "notification": "2027-04-14",
-                "is_verified": true
+                "is_verified": false
             },
             "Cycle-2": {
                 "abstract_deadline": "2027-04-12",
                 "deadline": "2027-04-19",
                 "notification": "2027-07-14",
-                "is_verified": true
+                "is_verified": false
             }
         }
     },
