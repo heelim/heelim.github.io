@@ -6318,9 +6318,9 @@
             "url": "https://conf.researchr.org/home/icse-2028",
             "location": "Hawaii, USA",
             "none": {
-                "abstract_deadline": "2027-06-24",
-                "deadline": "2027-07-01",
-                "notification": "2027-10-21",
+                "abstract_deadline": "2027-06-23",
+                "deadline": "2027-06-30",
+                "notification": "2027-10-22",
                 "is_verified": true
             }
         }
