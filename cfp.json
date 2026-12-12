@@ -281,17 +281,17 @@
             "url": "https://www.sigsac.org/ccs/CCS2027/",
             "location": "Atlanta, GA, USA",
             "Estimated (Cycle-1)": {
-                "abstract_deadline": "2027-01-07",
-                "deadline": "2027-01-14",
-                "early_notification": "2027-02-20",
-                "notification": "2027-04-09",
+                "abstract_deadline": "2027-01-11",
+                "deadline": "2027-01-15",
+                "early_notification": "2027-03-03",
+                "notification": "2027-04-14",
                 "is_verified": false
             },
             "Estimated (Cycle-2)": {
-                "abstract_deadline": "2027-04-22",
-                "deadline": "2027-04-29",
-                "early_notification": "2027-06-03",
-                "notification": "2027-07-17",
+                "abstract_deadline": "2027-04-12",
+                "deadline": "2027-04-19",
+                "early_notification": "2027-06-02",
+                "notification": "2027-07-14",
                 "is_verified": false
             }
         }
@@ -5879,11 +5879,11 @@
                 "notification": "2026-11-14",
                 "is_verified": true
             },
-            "Estimated (Cycle-2)": {
-                "abstract_deadline": "2027-02-01",
-                "deadline": "2027-02-08",
-                "notification": "2027-05-16",
-                "is_verified": false
+            "Cycle-2": {
+                "abstract_deadline": "2027-01-18",
+                "deadline": "2027-01-25",
+                "notification": "2027-05-03",
+                "is_verified": true
             }
         }
     },
@@ -6318,9 +6318,9 @@
             "url": "https://conf.researchr.org/home/icse-2028",
             "location": "Hawaii, USA",
             "none": {
-                "abstract_deadline": "2027-06-24",
-                "deadline": "2027-07-01",
-                "notification": "2027-10-21",
+                "abstract_deadline": "2027-06-23",
+                "deadline": "2027-06-30",
+                "notification": "2027-10-22",
                 "is_verified": true
             }
         }
