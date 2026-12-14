@@ -5462,16 +5462,15 @@
             }
         },
         "2027": {
-            "date": "November 16-18, 2027",
-            "start_date": "2027-11-16",
-            "finish_date": "2027-11-18",
-            "url": "https://sigops.org/s/conferences/atc/2026/",
-            "location": "",
-            "Estimated": {
-                "deadline": "2027-06-10",
-                "early_notification": "2027-08-01",
-                "notification": "2027-09-18",
-                "is_verified": false
+            "date": "June 28 - July 1, 2027",
+            "start_date": "2027-06-28",
+            "finish_date": "2027-07-01",
+            "url": "https://atc.sigops.org/2027/call-for-papers/",
+            "location": "Rennes, France",
+            "none": {
+                "deadline": "2027-01-19",
+                "notification": "2027-04-27",
+                "is_verified": true
             }
         }
     },
