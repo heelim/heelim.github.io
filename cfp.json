@@ -1754,7 +1754,7 @@
             "start_date": "2027-10-31",
             "finish_date": "2027-11-04",
             "url": "http://www.microarch.org/micro59",
-            "location": "",
+            "location": "Washington, DC, USA",
             "Estimated": {
                 "abstract_deadline": "2027-03-31",
                 "deadline": "2027-04-07",
@@ -5947,7 +5947,7 @@
             "location": "Bellevue, WA, USA",
             "none": {
                 "deadline": "2026-10-30",
-                "notification": "2027-02-28",
+                "notification": "2027-03-16",
                 "is_verified": true
             }
         }
