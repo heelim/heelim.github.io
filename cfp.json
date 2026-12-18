@@ -5719,11 +5719,11 @@
             "finish_date": "2027-10-15",
             "url": "https://esweek.org/emsoft/",
             "location": "Long Beach, CA, USA",
-            "Estimated": {
-                "abstract_deadline": "2027-03-23",
-                "deadline": "2027-03-30",
-                "notification": "2027-07-17",
-                "is_verified": false
+            "Journal Track": {
+                "abstract_deadline": "2027-03-22",
+                "deadline": "2027-03-29",
+                "notification": "2027-07-16",
+                "is_verified": true
             }
         }
     },
@@ -6066,10 +6066,11 @@
             "finish_date": "2027-12-03",
             "url": "https://2027.rtss.org/",
             "location": "Naples, Italy",
-            "Estimated": {
-                "deadline": "2027-05-21",
-                "notification": "2027-07-01",
-                "is_verified": false
+            "none": {
+                "abstract_deadline": "2027-05-24",
+                "deadline": "2027-05-27",
+                "notification": "2027-07-30",
+                "is_verified": true
             }
         }
     },
