@@ -5130,11 +5130,11 @@
             "finish_date": "2027-10-07",
             "url": "https://iccv.thecvf.com/Conferences/2027",
             "location": "Hong Kong, China",
-            "Estimated": {
-                "abstract_deadline": "2027-03-03",
-                "deadline": "2027-03-07",
-                "notification": "2027-06-25",
-                "is_verified": false
+            "none": {
+                "abstract_deadline": "2027-03-04",
+                "deadline": "2027-03-11",
+                "notification": "2027-06-09",
+                "is_verified": true
             }
         }
     },
