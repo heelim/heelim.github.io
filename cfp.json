@@ -281,17 +281,17 @@
             "url": "https://www.sigsac.org/ccs/CCS2027/",
             "location": "Atlanta, GA, USA",
             "Estimated (Cycle-1)": {
-                "abstract_deadline": "2027-01-07",
-                "deadline": "2027-01-14",
-                "early_notification": "2027-02-20",
-                "notification": "2027-04-09",
+                "abstract_deadline": "2027-01-11",
+                "deadline": "2027-01-15",
+                "early_notification": "2027-03-03",
+                "notification": "2027-04-14",
                 "is_verified": false
             },
             "Estimated (Cycle-2)": {
-                "abstract_deadline": "2027-04-22",
-                "deadline": "2027-04-29",
-                "early_notification": "2027-06-03",
-                "notification": "2027-07-17",
+                "abstract_deadline": "2027-04-12",
+                "deadline": "2027-04-19",
+                "early_notification": "2027-06-02",
+                "notification": "2027-07-14",
                 "is_verified": false
             }
         }
@@ -1754,7 +1754,7 @@
             "start_date": "2027-10-31",
             "finish_date": "2027-11-04",
             "url": "http://www.microarch.org/micro59",
-            "location": "",
+            "location": "Washington, DC, USA",
             "Estimated": {
                 "abstract_deadline": "2027-03-31",
                 "deadline": "2027-04-07",
@@ -3491,9 +3491,9 @@
             }
         },
         "2027": {
-            "date": "April 19-23, 2027",
+            "date": "April 19-22, 2027",
             "start_date": "2027-04-19",
-            "finish_date": "2027-04-23",
+            "finish_date": "2027-04-22",
             "url": "https://2027.eurosys.org/cfp.html",
             "location": "Rabat, Morocco",
             "Spring": {
@@ -5130,11 +5130,11 @@
             "finish_date": "2027-10-07",
             "url": "https://iccv.thecvf.com/Conferences/2027",
             "location": "Hong Kong, China",
-            "Estimated": {
-                "abstract_deadline": "2027-03-03",
-                "deadline": "2027-03-07",
-                "notification": "2027-06-25",
-                "is_verified": false
+            "none": {
+                "abstract_deadline": "2027-03-04",
+                "deadline": "2027-03-11",
+                "notification": "2027-06-09",
+                "is_verified": true
             }
         }
     },
@@ -5462,16 +5462,15 @@
             }
         },
         "2027": {
-            "date": "November 16-18, 2027",
-            "start_date": "2027-11-16",
-            "finish_date": "2027-11-18",
-            "url": "https://sigops.org/s/conferences/atc/2026/",
-            "location": "",
-            "Estimated": {
-                "deadline": "2027-06-10",
-                "early_notification": "2027-08-01",
-                "notification": "2027-09-18",
-                "is_verified": false
+            "date": "June 28 - July 1, 2027",
+            "start_date": "2027-06-28",
+            "finish_date": "2027-07-01",
+            "url": "https://atc.sigops.org/2027/call-for-papers/",
+            "location": "Rennes, France",
+            "none": {
+                "deadline": "2027-01-19",
+                "notification": "2027-04-27",
+                "is_verified": true
             }
         }
     },
@@ -5720,11 +5719,11 @@
             "finish_date": "2027-10-15",
             "url": "https://esweek.org/emsoft/",
             "location": "Long Beach, CA, USA",
-            "Estimated": {
-                "abstract_deadline": "2027-03-23",
-                "deadline": "2027-03-30",
-                "notification": "2027-07-17",
-                "is_verified": false
+            "Journal Track": {
+                "abstract_deadline": "2027-03-22",
+                "deadline": "2027-03-29",
+                "notification": "2027-07-16",
+                "is_verified": true
             }
         }
     },
@@ -5879,11 +5878,11 @@
                 "notification": "2026-11-14",
                 "is_verified": true
             },
-            "Estimated (Cycle-2)": {
-                "abstract_deadline": "2027-02-01",
-                "deadline": "2027-02-08",
-                "notification": "2027-05-16",
-                "is_verified": false
+            "Cycle-2": {
+                "abstract_deadline": "2027-01-18",
+                "deadline": "2027-01-25",
+                "notification": "2027-05-03",
+                "is_verified": true
             }
         }
     },
@@ -5902,9 +5901,9 @@
             }
         },
         "2027": {
-            "date": "June 5-11, 2027",
+            "date": "June 5-6, 2027",
             "start_date": "2027-06-05",
-            "finish_date": "2027-06-11",
+            "finish_date": "2027-06-06",
             "url": "https://pldi27.sigplan.org/",
             "location": "Atlanta, GA, USA",
             "Estimated": {
@@ -5948,7 +5947,7 @@
             "location": "Bellevue, WA, USA",
             "none": {
                 "deadline": "2026-10-30",
-                "notification": "2027-02-28",
+                "notification": "2027-03-16",
                 "is_verified": true
             }
         }
@@ -6067,10 +6066,11 @@
             "finish_date": "2027-12-03",
             "url": "https://2027.rtss.org/",
             "location": "Naples, Italy",
-            "Estimated": {
-                "deadline": "2027-05-21",
-                "notification": "2027-07-01",
-                "is_verified": false
+            "none": {
+                "abstract_deadline": "2027-05-24",
+                "deadline": "2027-05-27",
+                "notification": "2027-07-30",
+                "is_verified": true
             }
         }
     },
@@ -6318,9 +6318,9 @@
             "url": "https://conf.researchr.org/home/icse-2028",
             "location": "Hawaii, USA",
             "none": {
-                "abstract_deadline": "2027-06-24",
-                "deadline": "2027-07-01",
-                "notification": "2027-10-21",
+                "abstract_deadline": "2027-06-23",
+                "deadline": "2027-06-30",
+                "notification": "2027-10-22",
                 "is_verified": true
             }
         }
@@ -6528,9 +6528,9 @@
             }
         },
         "2027": {
-            "date": "October 10-15, 2027",
-            "start_date": "2027-10-10",
-            "finish_date": "2027-10-15",
+            "date": "October 11-12, 2027",
+            "start_date": "2027-10-11",
+            "finish_date": "2027-10-12",
             "url": "https://conf.researchr.org/home/sas-2027",
             "location": "Prague, Czechia",
             "Estimated": {
