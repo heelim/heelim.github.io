@@ -737,6 +737,23 @@
         "kiise": "최우수",
         "bk21plus": "3"
     },
+    "ICCAD": {
+        "fullname": "IEEE/ACM International Conference on Computer-Aided Design",
+        "domains": [
+            "Hardware",
+            "Design Automation"
+        ],
+        "keywords": [
+            "Electronic Design Automation",
+            "Hardware Design",
+            "System Design",
+            "VLSI",
+            "Hardware Security",
+            "Verification and Test"
+        ],
+        "kiise": "우수",
+        "bk21plus": "3"
+    },
     "DATE": {
         "fullname": "Design, Automation & Test in Europe Conference",
         "domains": [

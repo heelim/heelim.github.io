@@ -5753,6 +5753,35 @@
             }
         }
     },
+    "ICCAD": {
+        "2026": {
+            "date": "November 8-12, 2026",
+            "start_date": "2026-11-08",
+            "finish_date": "2026-11-12",
+            "url": "https://iccad.com/2026/authors/call-for-papers",
+            "location": "San Jose, CA, USA",
+            "none": {
+                "abstract_deadline": "2026-04-07",
+                "deadline": "2026-04-14",
+                "notification": "2026-07-11",
+                "camera_ready": "2026-09-04",
+                "is_verified": true
+            }
+        },
+        "2027": {
+            "date": "November 7-11, 2027",
+            "start_date": "2027-11-07",
+            "finish_date": "2027-11-11",
+            "url": "https://iccad.com/2026/authors/call-for-papers",
+            "location": "",
+            "Estimated": {
+                "abstract_deadline": "2027-04-06",
+                "deadline": "2027-04-13",
+                "notification": "2027-07-10",
+                "is_verified": false
+            }
+        }
+    },
     "ICCD": {
         "2026": {
             "date": "November 16-18, 2026",
@@ -6429,7 +6458,7 @@
             "start_date": "2027-04-26",
             "finish_date": "2027-04-30",
             "url": "https://iclr.cc/Conferences/2027/CallForPapers",
-            "location": "California, USA",
+            "location": "San Francisco, CA, USA",
             "none": {
                 "abstract_deadline": "2026-09-18",
                 "deadline": "2026-09-25",
